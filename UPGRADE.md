@@ -62,7 +62,7 @@ This is a list of backwards compatibility (BC) breaks introduced in ProxyManager
 
 # 0.3.3
 
- * [Generated hydrators](https://github.com/Ocramius/ProxyManager/tree/master/docs/generated-hydrator.md) were introduced
+ * [Generated hydrators](https://github.com/Ocramius/ProxyManager/blob/9dc9a6beac29d89e386db0c01f1bb81100bcbbd4/docs/generated-hydrator.md) were introduced
 
 # 0.3.2
 
